@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>七海财经本质解读</title>
+    <link>https://www.xiaoyuzhoufm.com/</link>
+    <language>zh-CN</language>
+    <description>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</description>
+    <generator>xiaoyuzhou-rss-build.py</generator>
+    <itunes:author>七海</itunes:author>
+    <itunes:summary>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>七海</itunes:name>
+      <itunes:email>ql654360884@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://avalon66.github.io/qihai-podcast/cover.jpg" />
+    <itunes:category text="News">
+      <itunes:category text="Business News" />
+    </itunes:category>
+    <itunes:category text="Business" />
+    <item>
+      <title>第36期｜冬天来了，中国却少买了15%的天然气</title>
+      <description>【本期一句话】冬天来了，中国却少买了15%的天然气
+【表层】11月中国LNG（液化天然气）进口估算约590万吨，同比少15%，10月为550万吨。亚洲现货基准JKM约28美元/MMBtu，约为去年同期两倍；MMBtu即百万英热单位，是天然气计价单位。
+【本质】先算价差：按28美元进口、国内约22美元销售，买进来就是倒挂。22美元对应11月初国内均价，并非同日比较，但说明进口量跌不能直接当成需求垮了，买家在用脚投票。 谁有替代，谁就能等：中国有国产气、管道气，中俄东线2025年已达设计年输量380亿方，电厂煤炭库存超过一个月。
+【长期】中国这个冬天不会为现货LNG付28美元：到2027年1月31日，2026年12月中国LNG进口量同比仍为负（海关总署数据），且12月JKM月均价仍比中国国内LNG均价高5美元/MMBtu以上；国产气和管道气继续顶着，进口量只会在价差收窄后才回升。（JKM：东北亚液化天然气现货基准价；MMBtu：百万英热单位，天然气计价单位；LNG：液化天然气。） 验证标准：①海关总署公布的2026年12月LNG进口量同比为负；②12月JKM月均价与中国国内LNG均价的价差仍大于5美元/MMBtu（以公开报道的普氏JKM月均价与国内LNG均价为准）。验证日：2027年1月31日。 改判条件：12月进口同比转正，或价差收窄到3美元/MMBtu以内，或卡塔尔不可抗力解除且霍尔木兹恢复导致JKM单月跌超20%，改判中国重新回到现货市场抢货。
+主持：Aming、Xiaoyu。声音为AI合成。
+来源：彭博2026年11月30日报道（Kpler数据）；AInvest 2026年11月30日；东吴证券2026年12月1日燃气周报；Gas Infrastructure Europe库存数据。</description>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/36-2026-12-02-lng-daogua.mp3" length="7630821" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/36-2026-12-02-lng-daogua.mp3</guid>
+      <itunes:duration>14:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>36</itunes:episode>
+    </item>
+  </channel>
+</rss>
