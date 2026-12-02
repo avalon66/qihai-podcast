@@ -15,6 +15,11 @@
       <itunes:email>ql654360884@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://avalon66.github.io/qihai-podcast/cover.jpg" />
+    <image>
+      <url>https://avalon66.github.io/qihai-podcast/cover.jpg</url>
+      <title>七海财经本质解读</title>
+      <link>https://www.xiaoyuzhoufm.com/</link>
+    </image>
     <itunes:category text="News">
       <itunes:category text="Business News" />
     </itunes:category>
