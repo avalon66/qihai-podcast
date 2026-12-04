@@ -5,7 +5,7 @@
     <link>https://www.xiaoyuzhoufm.com/</link>
     <language>zh-CN</language>
     <description>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</description>
-    <generator>xiaoyuzhou-rss-build.py</generator>
+    <generator>xiaoyuzhou-rss-build-show.py</generator>
     <itunes:author>七海</itunes:author>
     <itunes:summary>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -20,24 +20,17 @@
       <title>七海财经本质解读</title>
       <link>https://www.xiaoyuzhoufm.com/</link>
     </image>
-    <itunes:category text="News">
-      <itunes:category text="Business News" />
-    </itunes:category>
     <itunes:category text="Business" />
     <item>
-      <title>第37期｜AI正式进了央行的账本</title>
-      <description>【本期一句话】AI正式进了央行的账本
-【表层】12月3日，潘功胜在中国人民银行—国际货币基金组织高级别会议上，把AI对生产率、通胀和金融稳定的影响摆上桌面。AI进入了央行需要评估的变量清单。
-【本质】同一笔AI投资，短期是需求：企业先采购、建设、用电，支出先发生，可能推升通胀。中长期才是供给：如果效率兑现，单位成本下降，才可能压低通胀。 这像成本核算：排款已经发生，降本还没入账。瓶颈在兑现时间，难点在行业和地区受益不均；一个利率无法同时精准照顾投资热的一头和需求弱的一头。
-【长期】AI已从产业话题正式进入央行操作框架：到2027年3月31日，中国人民银行2026年四季度货币政策执行报告（约2027年2月发布）中会出现对AI影响生产率、通胀或金融稳定的机制性论述（不只是“加强研究”的表态），且科技创新和技术改造再贷款余额较2026年三季度末继续增长；若四季度报告只字不提AI，或相关再贷款余额环比下降，改判AI仍停留在表态层。（科技创新和技术改造再贷款：央行支持科技创新和技术改造的再贷款工具，余额在季度货币政策执行报告中披露；DR001：银行间存款类机构隔夜回购利率；DR007：七天期回购利率。） 验证标准：①2026年四季度货币政策执行报告正文出现AI对生产率、通胀或金融稳定的机制性论述；②报告披露的科技创新和技术改造再贷款余额较2026年三季度末增长；③2026年12月至2027年3月期间，无中国头部AI大模型企业大规模债务融资风险事件的公开报道。验证日：2027年3月31日。 改判条件：四季度报告只字不提AI，或科技创新再贷款余额环比下降，改判AI仍停留在表态层、未进操作层；若出现头部AI企业高杠杆债务风险事件，改判“中国AI融资同样转向债务依赖”的分判断。
-主持：Aming、Xiaoyu。声音为AI合成。
-来源：中国人民银行网站2026年12月3日潘功胜致辞全文（21经济网转载）；路透2026年12月2日中国货币市场报道。</description>
-      <pubDate>Thu, 03 Dec 2026 20:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/37-2026-12-03-ai-yanghang-zhangben.mp3" length="7825125" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/37-2026-12-03-ai-yanghang-zhangben.mp3</guid>
-      <itunes:duration>15:09</itunes:duration>
+      <title>第38期｜中间价创新高，央行却踩着刹车</title>
+      <description>【本期一句话】中间价创新高不是央行放手，是央行在用中间价踩刹车——方向上让人民币升，速度上不让它升太快；看汇率别只看新高，要看中间价和市场价之间那几百点的缺口。
+来源：中国人民银行网站2026年12月4日人民币汇率中间价公告；路透2026年12月4日人民币汇市报道（TradingView转载）；中国外汇交易中心中间价历史数据；上海证券报2026年12月4日头版摘要引海关数据。</description>
+      <pubDate>Fri, 04 Dec 2026 20:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/38-2026-12-04-zhongjianjia.mp3" length="7570965" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/38-2026-12-04-zhongjianjia.mp3</guid>
+      <itunes:duration>14:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>37</itunes:episode>
+      <itunes:episode>38</itunes:episode>
     </item>
   </channel>
 </rss>
