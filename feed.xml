@@ -22,15 +22,15 @@
     </image>
     <itunes:category text="Business" />
     <item>
-      <title>第38期｜中间价创新高，央行却踩着刹车</title>
-      <description>【本期一句话】中间价创新高不是央行放手，是央行在用中间价踩刹车——方向上让人民币升，速度上不让它升太快；看汇率别只看新高，要看中间价和市场价之间那几百点的缺口。
-来源：中国人民银行网站2026年12月4日人民币汇率中间价公告；路透2026年12月4日人民币汇市报道（TradingView转载）；中国外汇交易中心中间价历史数据；上海证券报2026年12月4日头版摘要引海关数据。</description>
-      <pubDate>Fri, 04 Dec 2026 20:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/38-2026-12-04-zhongjianjia.mp3" length="7570965" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/38-2026-12-04-zhongjianjia.mp3</guid>
-      <itunes:duration>14:41</itunes:duration>
+      <title>第39期｜非农转负，失业率却降了——缺的是人，不是需求</title>
+      <description>非农转负、失业率却降了，这次缺的不是需求，是人——岗位没增加多少，人却先退出了；企业不是不想招，是招不到，经济更像低速巡航，不是急刹车。
+来源：美国劳工统计局《The Employment Situation — November 2026》（2026年12月4日）；美国劳工统计局《Job Openings and Labor Turnover — October 2026》（2026年12月1日）；美国劳工部初请失业金数据（2026年12月3日，经媒体报道）；财联社、鉅亨网2026年12月5日非农报道。</description>
+      <pubDate>Sat, 05 Dec 2026 20:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/39-2026-12-05-feinong-que-ren.mp3" length="7201269" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/39-2026-12-05-feinong-que-ren.mp3</guid>
+      <itunes:duration>14:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>38</itunes:episode>
+      <itunes:episode>39</itunes:episode>
     </item>
   </channel>
 </rss>
