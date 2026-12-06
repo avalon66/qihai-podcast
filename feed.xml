@@ -5,7 +5,7 @@
     <link>https://www.xiaoyuzhoufm.com/</link>
     <language>zh-CN</language>
     <description>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</description>
-    <generator>xiaoyuzhou-rss-build-show.py</generator>
+    <generator>xiaoyuzhou-rss-build.py</generator>
     <itunes:author>七海</itunes:author>
     <itunes:summary>Aming 和 Xiaoyu 每天对谈，一期讲清一条财经商业新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -20,17 +20,24 @@
       <title>七海财经本质解读</title>
       <link>https://www.xiaoyuzhoufm.com/</link>
     </image>
+    <itunes:category text="News">
+      <itunes:category text="Business News" />
+    </itunes:category>
     <itunes:category text="Business" />
     <item>
-      <title>第39期｜非农转负，失业率却降了——缺的是人，不是需求</title>
-      <description>非农转负、失业率却降了，这次缺的不是需求，是人——岗位没增加多少，人却先退出了；企业不是不想招，是招不到，经济更像低速巡航，不是急刹车。
-来源：美国劳工统计局《The Employment Situation — November 2026》（2026年12月4日）；美国劳工统计局《Job Openings and Labor Turnover — October 2026》（2026年12月1日）；美国劳工部初请失业金数据（2026年12月3日，经媒体报道）；财联社、鉅亨网2026年12月5日非农报道。</description>
-      <pubDate>Sat, 05 Dec 2026 20:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/39-2026-12-05-feinong-que-ren.mp3" length="7201269" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/39-2026-12-05-feinong-que-ren.mp3</guid>
-      <itunes:duration>14:01</itunes:duration>
+      <title>第40期｜渗透率首破70%，新能源自己却连跌11个月——份额是燃油车让出来的</title>
+      <description>【本期一句话】渗透率首破70%，新能源自己却连跌11个月——份额是燃油车让出来的
+【表层】11月，新能源乘用车零售118.9万辆，同比下降10%，连续第11个月下滑；渗透率却首次突破70%，达到70.2%。
+【本质】需求约束在收入预期：居民对未来收入信心偏弱，降价未必能让人下单。政策、年末冲量和“双11”金融及置换权益，推动了温和复苏。 市场正呈现从增量转向存量置换的特征：新增购买需求变弱，换车需求更重要。不过，仅凭销量下滑，还不能证明换车者已占主力。
+【长期】到2027年7月31日，国内新能源零售仍未恢复同比正增长（置换市场定型：2027年6月单月新能源零售同比仍为负，2027年1—6月累计同比仍为负），且6月渗透率仍在65%以上（份额高位是靠燃油车继续萎缩撑着，不是新能源放量）；批发与零售继续背离（批发累计同比仍为正、继续高于零售，出口继续消化产能）。（新能源零售：乘联分会口径的国内终端卖给消费者的新能源乘用车数量；渗透率：新能源零售占全部乘用车零售的比重；批发：厂家卖给经销商的数量，含出口。） 验证标准：①2027年7月上旬乘联分会公布的6月新能源零售同比为负；②2027年1—6月新能源零售累计同比为负；③2027年6月新能源零售渗透率≥65%。验证日：2027年7月31日。 改判条件：2027年上半年任一单月新能源零售同比转正且次月继续转正，或1—6月累计同比转正，改判需求回暖、置换市场判断不成立。
+主持：Aming、Xiaoyu。声音为AI合成。
+来源：乘联分会2026年11月初步数据（2026年12月3日，经CnEVPost报道）；乘联分会11月初步统计（经媒体转述）。</description>
+      <pubDate>Sun, 06 Dec 2026 20:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-podcast/audio/40-2026-12-06-shentou.mp3" length="7948437" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-podcast/audio/40-2026-12-06-shentou.mp3</guid>
+      <itunes:duration>15:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>39</itunes:episode>
+      <itunes:episode>40</itunes:episode>
     </item>
   </channel>
 </rss>
